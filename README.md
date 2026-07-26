@@ -23,6 +23,7 @@ I'm a backend-focused Software Engineer with 10+ years of experience architectin
 [![Ollama](https://img.shields.io/badge/Ollama-white?logo=ollama&logoColor=black)](https://ollama.com/) [![Hermes](https://img.shields.io/badge/Hermes-white?logo=hermes&logoColor=black)](#) [![LM Studio](https://img.shields.io/badge/LM%20Studio-purple?logo=lmstudio&logoColor=white)](https://lmstudio.ai/)
 [![HTTPie](https://img.shields.io/badge/HTTPie-black?logo=httpie&logoColor=white)](https://httpie.io/)
 [![Windows 11](https://custom-icon-badges.demolab.com/badge/Windows-0078D6?logo=windows11&logoColor=white)](https://www.microsoft.com/en-us/software-download/windows11) [![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?logo=ubuntu&logoColor=white)](https://ubuntu.com/) 
+[![VMware](https://img.shields.io/badge/VMware-blue?logo=vmware&logoColor=white)](#)
 
 ### 💼 Work Stack
 >*Tech stack used for work.*
