@@ -6,6 +6,9 @@
 [![InfoSec Explorer](https://img.shields.io/badge/InfoSec%20Explorer-darkred?style=for-the-badge)](https://github.com/mf-rl)
 [![AI-Augmented Dev](https://img.shields.io/badge/AI--Augmented%20Dev-blueviolet?style=for-the-badge)](https://github.com/mf-rl)
 
+| <img src="images/giphy.gif" alt="Banner" width="200">  | [![Profile Image](https://tryhackme-badges.s3.amazonaws.com/mfrl.png)](https://tryhackme.com/p/mfrl) |
+| ------------- | ------------- |
+
 <!--[![Profile Image](https://tryhackme-badges.s3.amazonaws.com/mfrl.png)](https://tryhackme.com/p/mfrl)-->
 
 </div>
