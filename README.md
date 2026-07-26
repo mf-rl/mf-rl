@@ -13,7 +13,9 @@
 
 </div>
 
-I'm a backend-focused Software Engineer with 10+ years of experience architecting and scaling distributed systems for the finance and retail industries, working mainly with .NET and Java to build resilient RESTful APIs and microservices. Driven by a genuine curiosity for emerging technology, I constantly research new tools, frameworks, and AI-driven workflows — including Claude, GitHub Copilot, and OpenAI Codex — and find practical ways to weave them into my engineering practice, while also deepening my skills in application security, Linux, and cloud infrastructure through hands-on labs and personal projects.
+I'm a backend-focused software engineer with 10+ years designing and scaling distributed systems for finance and retail. I spend my days building resilient RESTful APIs and microservices in .NET and Java, solving thorny problems around reliability, observability, and performance. I enjoy simplifying complex architectures, modernizing platforms, reducing operational friction, and keeping mission‑critical services running smoothly under heavy load. 
+
+A relentless tinkerer, I follow emerging tech closely and experiment with AI-driven workflows like Claude, GitHub Copilot, and OpenAI Codex, finding practical ways to weave them into engineering and review processes. Outside of production work I sharpen my chops in application security, Linux, and cloud infrastructure through hands-on labs and personal projects. Whether I’m prototyping an AI-assisted dev loop, hardening a service, or mentoring teammates, my goal is the same: build backend systems that are robust, scalable, and a little bit delightful to operate.
 
 ---
 
