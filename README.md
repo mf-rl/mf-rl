@@ -13,11 +13,11 @@
 
 </div>
 
-I'm a backend-focused software engineer with more than 10 years of experience building and maintaining systems for the finance and retail industries. I primarily work with .NET and Java, developing REST APIs, microservices, and integrations with an emphasis on reliability, maintainability, observability, and performance.
+I'm a backend engineer with more than 10 years in finance and retail. I mostly write .NET and Java: REST APIs, microservices, and integrations. Observability and reliability matter most to me, and I try to keep the code easy to maintain and fast.
 
-I enjoy simplifying complex systems, modernizing existing applications, improving development workflows, and investigating production issues. I also experiment with AI-assisted development tools such as Claude, GitHub Copilot, and OpenAI Codex to understand where they can provide practical value during implementation and code review.
+My favorite work is untangling a system that got more complicated than it needs to be, or finding the cause of a production issue. I also try Claude, GitHub Copilot, and OpenAI Codex, mainly to see where they help in implementation and code review.
 
-Outside of work, I build personal projects and continue developing my knowledge of application security, Linux, cloud infrastructure, and local AI systems.
+Outside work I build side projects and study application security, Linux, cloud infrastructure, and local AI. I'm also working through a learning path in AI engineering and agentic systems.
 
 ---
 
